@@ -1,7 +1,7 @@
 {
- "versionCode": 23,
- "versionName": "3.2",
- "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.2.apk",
- "sha256": "8696585a0f459c540cc087e12be663dae0b16ead4ee764042e5eccf78cec175e",
- "notes": "• גרסת בדיקה של העדכון האוטומטי\n• אם אתה רואה את זה – העדכון מתוך האפליקציה עובד ✓"
+ "versionCode": 24,
+ "versionName": "3.3",
+ "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.3.apk",
+ "sha256": "aca116e3c55132fadfbf4578a9682d8b1084f1984b8c068a6f4faa32f2503bde",
+ "notes": "• עדכון בדיקה קטן – בלי שינויים באפליקציה"
 }
