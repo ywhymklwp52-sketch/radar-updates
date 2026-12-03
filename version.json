@@ -1,7 +1,7 @@
 {
- "versionCode": 27,
- "versionName": "3.6",
- "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.6.apk",
- "sha256": "79b0b676464f3202e6deb0822d070682bbed5d773d3524c91d9db748af354fad",
- "notes": "• חדש: שעות שקט – בהגדרות בוחרים משעה עד שעה (למשל 21:00–07:00) שלא יצלצל. העבודות נשמרות.\n• הכתובת המדויקת במסך המיקום, מתעדכנת כל 10 דקות"
+ "versionCode": 28,
+ "versionName": "3.7",
+ "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.7.apk",
+ "sha256": "7a6807d2d67aec1a40a2c2d442311739825555441c2be13580d1199432975daf",
+ "notes": "• מזהה שכונות: \"ג'וקים באפרידר\" = אשקלון, \"רובע ז'\" = אשדוד (1,277 שכונות בכל הארץ)\n• קיצורים ואזורים: ב\"ש, ת\"א, מועצות אזוריות, אנגלית וערבית\n• במסך המיקום: \"אשקלון, אפרידר\"\n• נבדק מול 6,000 הודעות – 0 צלצולי שווא"
 }
