@@ -1,7 +1,7 @@
 {
- "versionCode": 25,
- "versionName": "3.4",
- "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.4.apk",
- "sha256": "c08186d208a8ed2e4ead1f5cb1861518bf8d913edde31d7674ca2745447f57e2",
- "notes": "• התג \"יוחאי\" (לבדיקות) כבוי מעכשיו"
+ "versionCode": 26,
+ "versionName": "3.5",
+ "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.5.apk",
+ "sha256": "32a9530a4eeb7d0f81e9533ef57af85548ddabeb6ec7954f9739b2d886e7e2bc",
+ "notes": "• הכתובת המדויקת שלך במסך המיקום (רחוב ומספר)\n• המיקום מתעדכן כל 10 דקות"
 }
