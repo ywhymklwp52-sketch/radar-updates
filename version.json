@@ -1,7 +1,7 @@
 {
- "versionCode": 26,
- "versionName": "3.5",
- "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.5.apk",
- "sha256": "32a9530a4eeb7d0f81e9533ef57af85548ddabeb6ec7954f9739b2d886e7e2bc",
- "notes": "• הכתובת המדויקת שלך במסך המיקום (רחוב ומספר)\n• המיקום מתעדכן כל 10 דקות"
+ "versionCode": 27,
+ "versionName": "3.6",
+ "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.6.apk",
+ "sha256": "79b0b676464f3202e6deb0822d070682bbed5d773d3524c91d9db748af354fad",
+ "notes": "• חדש: שעות שקט – בהגדרות בוחרים משעה עד שעה (למשל 21:00–07:00) שלא יצלצל. העבודות נשמרות.\n• הכתובת המדויקת במסך המיקום, מתעדכנת כל 10 דקות"
 }
