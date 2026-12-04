@@ -1,7 +1,7 @@
 {
- "versionCode": 28,
- "versionName": "3.7",
- "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.7.apk",
- "sha256": "7a6807d2d67aec1a40a2c2d442311739825555441c2be13580d1199432975daf",
- "notes": "• מזהה שכונות: \"ג'וקים באפרידר\" = אשקלון, \"רובע ז'\" = אשדוד (1,277 שכונות בכל הארץ)\n• קיצורים ואזורים: ב\"ש, ת\"א, מועצות אזוריות, אנגלית וערבית\n• במסך המיקום: \"אשקלון, אפרידר\"\n• נבדק מול 6,000 הודעות – 0 צלצולי שווא"
+ "versionCode": 29,
+ "versionName": "3.8",
+ "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.8.apk",
+ "sha256": "97d5861fa682a35d5a7c83ab5e33198c9768246d850fe57d6a20bbe15d96065f",
+ "notes": "• היישובים והמושבים סביב אשקלון נתפסים הרבה יותר טוב (גם ארז, שחר, איתן, עזר – כשזו עבודה)\n• אותה עבודה בכמה קבוצות / הודעה שנערכה – מצלצל פעם אחת\n• חדש: \"מילים שלימדת\" עם מחיקה (בלשונית ערים)\n• עוד 298 שכונות באזור, ותיקוני באגים"
 }
