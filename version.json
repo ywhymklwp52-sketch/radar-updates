@@ -1,7 +1,7 @@
 {
- "versionCode": 29,
- "versionName": "3.8",
- "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.8.apk",
- "sha256": "97d5861fa682a35d5a7c83ab5e33198c9768246d850fe57d6a20bbe15d96065f",
- "notes": "• היישובים והמושבים סביב אשקלון נתפסים הרבה יותר טוב (גם ארז, שחר, איתן, עזר – כשזו עבודה)\n• אותה עבודה בכמה קבוצות / הודעה שנערכה – מצלצל פעם אחת\n• חדש: \"מילים שלימדת\" עם מחיקה (בלשונית ערים)\n• עוד 298 שכונות באזור, ותיקוני באגים"
+ "versionCode": 30,
+ "versionName": "3.8.1",
+ "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.8.1.apk",
+ "sha256": "8922f1e878a3084552bec36ba909da7cd37f616301b585ca209d82f86551ddcb",
+ "notes": "• קופסה שחורה: אם האפליקציה נסגרת – בפתיחה הבאה יופיע כפתור \"העתק\" לשליחה ל-Claude"
 }
