@@ -1,7 +1,7 @@
 {
- "versionCode": 30,
- "versionName": "3.8.1",
- "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.8.1.apk",
- "sha256": "8922f1e878a3084552bec36ba909da7cd37f616301b585ca209d82f86551ddcb",
- "notes": "• קופסה שחורה: אם האפליקציה נסגרת – בפתיחה הבאה יופיע כפתור \"העתק\" לשליחה ל-Claude"
+ "versionCode": 31,
+ "versionName": "3.8.2",
+ "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.8.2.apk",
+ "sha256": "2ba138285ec8f6563dc5329ef223f2578eeea6d744694b53c55971ab17a95bae",
+ "notes": "• תיקון דחוף: בגרסה 3.8 הזיהוי לא עבד בטלפון ולא היו צלצולים. עכשיו עובד – עדכן מיד"
 }
