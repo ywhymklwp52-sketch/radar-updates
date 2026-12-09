@@ -1,7 +1,7 @@
 {
- "versionCode": 32,
- "versionName": "3.9",
- "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.9.apk",
- "sha256": "74b2d255aeec1c30b4e5c67ad9f488451c5ecb0605eabd9fa49da05bfe0e9445",
- "notes": "• בדיקה עצמית: אם מנגנון הזיהוי לא עובד – שורה אדומה והתראה\n• שיאומי: בדיקת הרשאות אמיתית, שלבי התקנה חדשים (סוללה, מנעול, וואטסאפ), דוח \"הרדאר היה כבוי\"\n• הגנות נגד קריסה + 20 תיקוני באגים"
+ "versionCode": 33,
+ "versionName": "3.10",
+ "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.10.apk",
+ "sha256": "2f8b3f440282967612b0365f85fc09bf8f8f4fab24271be1654400ecefbc6384",
+ "notes": "• חדש: מתג \"כל הארץ\" (לשונית ערים ← בדיקות) – כל הדברה בכל יישוב בארץ מצלצלת\n• תיקון: המתג \"יוחאי\" לא נדלק על המסך"
 }
