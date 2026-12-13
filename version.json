@@ -1,7 +1,7 @@
 {
- "versionCode": 33,
- "versionName": "3.10",
- "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.10.apk",
- "sha256": "2f8b3f440282967612b0365f85fc09bf8f8f4fab24271be1654400ecefbc6384",
- "notes": "• חדש: מתג \"כל הארץ\" (לשונית ערים ← בדיקות) – כל הדברה בכל יישוב בארץ מצלצלת\n• תיקון: המתג \"יוחאי\" לא נדלק על המסך"
+ "versionCode": 34,
+ "versionName": "3.11",
+ "url": "https://raw.githubusercontent.com/ywhymklwp52-sketch/radar-updates/main/apk/RadarHadbarot-v3.11.apk",
+ "sha256": "df89c42013d9bc1496ea73c9d33e5e5fed75aa5d9a5d0478d05c82843431e9d1",
+ "notes": "מתג חדש: מצב רגיש (ערים ← בדיקות). כשהוא דלוק – כל הודעה עם שם יישוב בארץ או מחיר מצלצלת, בלי סינון ובלי סינון כפילויות. כבוי כברירת מחדל."
 }
